@@ -18,11 +18,12 @@
 
     <main class="login-main">
       <section class="signin-card" aria-labelledby="signinTitle">
-        <h1 id="signinTitle">Sign In</h1>
+        <p class="demo-ribbon">Portfolio demo by Sabahat Atta &middot; not a real streaming service</p>
+        <h1 id="signinTitle">Welcome to Streamora</h1>
         <form id="signinForm" novalidate>
           <label class="field-wrap">
-            <span>Email or username</span>
-            <input id="loginEmail" name="email" type="text" autocomplete="username" placeholder="Email or username" required>
+            <span>Demo email</span>
+            <input id="loginEmail" name="email" type="text" autocomplete="username" placeholder="demo@stream.local" required>
           </label>
           <label class="field-wrap password-field">
             <span>Password</span>
@@ -30,10 +31,10 @@
             <button class="password-toggle" type="button" data-toggle-password="loginPassword" aria-label="Show password">Show</button>
           </label>
           <div id="loginError" class="form-error" role="alert" aria-live="polite"></div>
-          <button class="streamora-button primary full" type="submit">Sign In</button>
+          <button class="streamora-button primary full" type="submit">Enter the demo</button>
           <div class="login-help-row">
-            <label class="remember"><input id="rememberMe" type="checkbox" checked> Remember me</label>
-            <button class="link-button" type="button" id="needHelpBtn">Need help?</button>
+            <label class="remember"><input id="rememberMe" type="checkbox" checked> Keep me in this demo</label>
+            <button class="link-button" type="button" id="needHelpBtn">How does this work?</button>
           </div>
         </form>
 
@@ -43,8 +44,8 @@
           <small>demo@stream.local · demo123</small>
         </div>
 
-        <p class="signup-copy">New to Streamora? <button type="button" class="link-button strong" id="showSignup">Sign up now</button>.</p>
-        <p class="recaptcha-copy">This page is protected by a local demo sign-in. No credentials are sent anywhere. This is an unofficial educational UI project.</p>
+        <p class="signup-copy">Want your own test profile? <button type="button" class="link-button strong" id="showSignup">Create a local demo account</button></p>
+        <p class="recaptcha-copy">Everything stays in your own browser. Nothing you type is sent anywhere. Do not use a password you use on real sites.</p>
       </section>
 
       <section class="signin-card signup-card hidden" id="signupCard" aria-labelledby="signupTitle">
@@ -62,8 +63,8 @@
     </main>
 
     <footer class="login-footer">
-      <p>Questions? Demo help center</p>
-      <div class="footer-grid"><span>FAQ</span><span>Help Center</span><span>Terms of Use</span><span>Privacy</span><span>Cookie Preferences</span><span>Corporate Information</span></div>
+      <p>Streamora is a front-end portfolio project built with HTML, CSS and JavaScript.</p>
+      <div class="footer-grid"><a href="https://sabahatatta200.github.io/Portfolio/">Portfolio</a><a href="https://github.com/sabahatatta200/Streamora">Source code</a></div>
     </footer>
   </div>
   <div id="app" class="hidden"></div>
