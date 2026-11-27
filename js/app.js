@@ -335,7 +335,6 @@
       const open=e.target.closest('[data-open]'); if(open){e.preventDefault();e.stopPropagation();const item=visibleById(open.dataset.open);if(item)detailModal(item);else toast('This title is unavailable for this profile.');return;}
       const rowNav=e.target.closest('[data-scroll-row]'); if(rowNav){const el=document.getElementById(rowNav.dataset.scrollRow);el?.scrollBy({left:Number(rowNav.dataset.dir)*el.clientWidth*.85,behavior:'smooth'});return;}
       const foot=e.target.closest('[data-footer-action]'); if(foot){toast("Streamora is a portfolio demo by Sabahat Atta. Accounts and lists are saved only in this browser.");return;}
-      if(e.target.id==='serviceCodeBtn'){toast('Service Code: STRM-2026-DEMO');return;}
       if(e.target.id==='modalClose'){closeModal();return;} if(e.target.id==='detailBackdrop'){closeModal();return;} if(e.target.closest('#playerBack')){closePlayer();return;}
       if(e.target.id==='profileMenuBtn'){const m=$('#profileMenu'),b=$('#profileMenuBtn'); const will=m.hasAttribute('hidden'); if(will)m.removeAttribute('hidden');else m.setAttribute('hidden','');b.setAttribute('aria-expanded',String(will));return;}
       if(e.target.id==='bellBtn'||e.target.closest('#bellBtn')){const panel=$('#notificationPanel'),b=$('#bellBtn'); const will=panel.hasAttribute('hidden'); if(will){panel.removeAttribute('hidden');(pdata().notifications||[]).forEach(n=>n.read=true);save();$('.notification-dot')?.remove();}else panel.setAttribute('hidden','');b.setAttribute('aria-expanded',String(will));return;}
